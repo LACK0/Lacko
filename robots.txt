@@ -1,0 +1,5 @@
+# lackoillustration.com: every crawler is welcome, including search engines and AI tools.
+User-agent: *
+Allow: /
+
+Sitemap: https://lackoillustration.com/sitemap.xml
